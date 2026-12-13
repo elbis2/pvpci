@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autotap",
+  "version": "${version}",
+  "name": "AutoTap",
+  "description": "Configurable W-tap / S-tap timing helper for Minecraft PvP.",
+  "authors": ["Hakan"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hakan.autotap.AutoTapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
